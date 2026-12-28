@@ -1,5 +1,5 @@
 name: Action Build System
-on: [push]
+on: [push, workflow_dispatch]
 env:
   CONTAINER: ubuntu:18.04
 
